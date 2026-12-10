@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22800084.svg)](https://doi.org/10.5281/zenodo.22800084)
 
+The badge's concept DOI always resolves to the latest release. The release matching the revised manuscript is v1.1.0, [10.5281/zenodo.25061047](https://doi.org/10.5281/zenodo.25061047).
+
 **Where in the mitochondrial genome can variants be called from bulk RNA-seq?**
 
 A position-level feasibility assessment of mitochondrial variant detection in bulk RNA-seq, measured in three independent cohorts.
