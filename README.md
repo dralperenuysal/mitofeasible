@@ -126,8 +126,8 @@ Four things people want from it, in ascending order of cost.
 
 ### 1. Apply the tool to your own data — minutes, no cluster
 
-`scripts/mitofeasible.py` works from a plain clone. It needs `pysam` and `scipy`
-and nothing else; it reads no config, and the measured error rate ships with it.
+`scripts/mitofeasible.py` works from a plain clone. It needs `pysam`, `scipy`,
+`pandas` and `numpy` and nothing else; it reads no config, and the measured error rate ships with it.
 
 ```bash
 python3 scripts/mitofeasible.py --selftest            # no data needed
@@ -138,6 +138,7 @@ python3 scripts/mitofeasible.py your.bam --calls your_calls.tsv
 or from Python:
 
 ```python
+import sys; sys.path.insert(0, "scripts")   # from the repository root
 from mitofeasible import feasibility
 
 m = feasibility("sample.bam")
