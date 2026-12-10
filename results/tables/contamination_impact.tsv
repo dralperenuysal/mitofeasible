@@ -1,0 +1,6 @@
+cohort	flagged	quantity	n	spearman	median_ratio	n_changed_2x
+primary (LCL)	1	epsilon	16485	0.997563488144575	1.0141502691886226	4
+chemistry: polya	6	surrogate	16521	0.9885074209836172	1.0052750240905186	54
+chemistry: polya	6	min_detectable_af	16536	0.9940782336127797	0.9994379923134113	46
+chemistry: rrna_depleted	6	surrogate	14835	0.9152825106140142	1.0	419
+chemistry: rrna_depleted	6	min_detectable_af	16057	0.9455904818383025	1.0231956858979094	428

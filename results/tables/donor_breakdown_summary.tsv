@@ -1,0 +1,7 @@
+set	cls	n
+all_positions	donor_driven	504
+all_positions	mixed	15808
+all_positions	systematic	249
+eps>=0.005	donor_driven	30
+eps>=0.005	mixed	5
+eps>=0.005	systematic	78
