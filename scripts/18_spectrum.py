@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Revision 1 (R2 point 4): substitution spectrum and read-position profile.
+"""Substitution spectrum and read-position profile.
 
 Post-mortem degradation, deamination and RNA editing leave signatures that sequencing
 error does not: C>T / G>A excess, A>G (editing), and enrichment at read ends. This

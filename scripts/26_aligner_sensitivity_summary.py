@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Revision 1 (R2 point 2): do the error floor and the NUMT effect depend on the aligner?
+"""Do the error floor and the NUMT effect depend on the aligner?
 
 Primary cohort (30 LCL), three alignments of each sample against both references:
   published  STAR, outFilterMultimapNmax 20 / MismatchNoverLmax 0.04 / SJDBoverhangMin 1

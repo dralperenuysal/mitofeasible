@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22800084.svg)](https://doi.org/10.5281/zenodo.22800084)
 
-The badge's concept DOI always resolves to the latest release. The release matching the revised manuscript is v1.1.0, [10.5281/zenodo.25061047](https://doi.org/10.5281/zenodo.25061047).
+The badge's concept DOI always resolves to the latest release. The release matching the manuscript is v1.1.0, [10.5281/zenodo.25061047](https://doi.org/10.5281/zenodo.25061047).
 
 **Where in the mitochondrial genome can variants be called from bulk RNA-seq?**
 
@@ -74,14 +74,12 @@ GEUVADIS carries what nothing else on the shortlist does: the same individuals h
 | 9 | `09_figures.py`, `09b_circularity.py` | Figures and manuscript materials |
 | + | `11_indel_at_homopolymers.py` | Is the poly-C noise length ambiguity reaching a substitution pileup? |
 | + | `12_chemistry.py` | poly(A) vs rRNA depletion: yield, composition, detection limits |
-| R1 | `16_donor_breakdown.py`, `17_rescued_reads_alleles.py` | High-error positions by donor; alleles on reads masking rescues |
-| R1 | `18_spectrum.py`, `25_spectrum_summary.py` | Substitution spectrum by class and read cycle |
-| R1 | `19_mixture.py` | In silico mixtures: recall and false positives against known fractions |
-| R1 | `20_*.slurm`, `26_aligner_sensitivity_summary.py` | STAR defaults and HISAT2 vs the published alignment |
-| R1 | `21_contamination.slurm`, `23_contamination_impact.py` | Haplocheck contamination and its effect on the error rate |
-| R1 | `22_bacterial_competition.slurm`, `24_bacterial_control.slurm` | chrM reads competed against bacteria, with a tiled positive control |
-
-R1 rows are the analyses added in revision for the journal's reviewers.
+| + | `16_donor_breakdown.py`, `17_rescued_reads_alleles.py` | High-error positions by donor; alleles on reads masking rescues |
+| + | `18_spectrum.py`, `25_spectrum_summary.py` | Substitution spectrum by class and read cycle |
+| + | `19_mixture.py` | In silico mixtures: recall and false positives against known fractions |
+| + | `20_*.slurm`, `26_aligner_sensitivity_summary.py` | STAR defaults and HISAT2 vs the published alignment |
+| + | `21_contamination.slurm`, `23_contamination_impact.py` | Haplocheck contamination and its effect on the error rate |
+| + | `22_bacterial_competition.slurm`, `24_bacterial_control.slurm` | chrM reads competed against bacteria, with a tiled positive control |
 
 Phases 0 and 1 halt for human review. Cohort selection is a scientific decision, not an automation step.
 

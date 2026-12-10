@@ -1,5 +1,5 @@
 #!/bin/bash
-# Revision 1 (R2 point 2): HISAT2 indexes of the same two references STAR used
+# HISAT2 indexes of the same two references STAR used
 # (A: as distributed, B: NUMT-masked), so the aligner is the only difference.
 #   cd "$MTCOV_ROOT"; sbatch --array=0-1 ~/mtcovmap/scripts/20_hisat2_index.slurm
 #SBATCH --job-name=mtcov_h2idx

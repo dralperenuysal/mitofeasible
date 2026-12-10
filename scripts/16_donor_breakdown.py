@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Revision 1 (reviewer 1, point 2): are the high-error positions systematic or donor-specific?
+"""Are the high-error positions systematic or donor-specific?
 
 The 1000 Genomes callset records near-fixed variants only, and an LCL can carry
 true heteroplasmy. A position that is "high error" because one donor is

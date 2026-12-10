@@ -1,5 +1,5 @@
 #!/bin/bash
-# Revision 1 (R2 point 2): is the error floor or the NUMT effect an artefact of
+# Is the error floor or the NUMT effect an artefact of
 # the aligner or of the STAR settings? Each primary-cohort sample is realigned
 #   stardef  STAR 2.7.11b with its true defaults (the published run set
 #            outFilterMultimapNmax 20, outFilterMismatchNoverLmax 0.04,

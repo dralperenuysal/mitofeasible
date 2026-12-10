@@ -1,5 +1,5 @@
 #!/bin/bash
-# Revision 1 (R2 point 5), positive control for 22_bacterial_competition.slurm.
+# Positive control for 22_bacterial_competition.slurm.
 # The five panel genomes are tiled into 100 bp reads (step 25, both strands) and
 #  1. aligned with STAR to the unmasked genome (arm A) with the published
 #     settings AND with STAR's true defaults: how many land on chrM at all?

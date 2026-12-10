@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Revision 1 (R1 point 3, R2 point 6): do the reads that NUMT masking rescues look like chrM?
+"""Do the reads that NUMT masking rescues look like chrM?
 
 Masking only ever adds reads to chrM (Results 3.2), so per donor and position the
 rescued set is B - A. If rescued reads were diverged NUMT copies forced onto chrM,

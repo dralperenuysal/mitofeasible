@@ -1,5 +1,5 @@
 #!/bin/bash
-# Revision 1 (R2 point 3): mtDNA cross-contamination with Haplocheck 1.3.3, on
+# mtDNA cross-contamination with Haplocheck 1.3.3, on
 # mutserve 2.0.3 calls (level 0.01, its defaults otherwise) from every arm-A chrM
 # BAM. Both jars are fetched into $ROOT/tools (no conda, no pip) and run with the
 # container's Java.

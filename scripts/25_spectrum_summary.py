@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Revision 1 (R2 point 4): pool 18_spectrum.py output by cohort and chemistry.
+"""Pool 18_spectrum.py output by cohort and chemistry.
 
 Rates are mismatches over aligned bases of the same reference base (bq >= 20,
 fixed differences excluded), on the rCRS forward strand. Two summaries:

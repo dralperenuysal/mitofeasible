@@ -1,5 +1,5 @@
 #!/bin/bash
-# Revision 1 (R2 point 5): could non-human reads sit on chrM and raise the floor?
+# Could non-human reads sit on chrM and raise the floor?
 # Every read in each arm-A chrM BAM is re-aligned, unspliced, with HISAT2 against
 # rCRS together with bacteria that share homology with mtDNA or are common reagent
 # contaminants: Paracoccus denitrificans PD1222, E. coli K-12 MG1655, Cutibacterium

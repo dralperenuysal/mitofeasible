@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Revision 1 (R2 point 3): does the mtDNA contamination Haplocheck flags move the floors?
+"""Does the mtDNA contamination Haplocheck flags move the floors?
 
 Reads 21_contamination.slurm's haplocheck.txt, then recomputes every floor with
 the flagged libraries removed, using the published estimators unchanged:

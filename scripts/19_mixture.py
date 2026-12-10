@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Revision 1 (R1 point 1): test the detection limits against a known truth.
+"""Test the detection limits against a known truth.
 
 In-silico heteroplasmy: two donors of different haplotype are mixed at a known
 fraction f. At every position where their major alleles differ, the minor allele's
